@@ -7,7 +7,7 @@
 <p align="center"><b>L'espace de travail tout-en-un, entièrement gratuit — sur le Web, Windows et tout l'écosystème Apple.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.1-orange" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.1.0-orange" alt="Version">
   <img src="https://img.shields.io/badge/plateformes-Web%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20watchOS%20%7C%20CarPlay%20%7C%20visionOS-blue" alt="Plateformes">
   <img src="https://img.shields.io/badge/licence-propri%C3%A9taire-red" alt="Licence">
   <a href="https://nova.akra13.fr/"><img src="https://img.shields.io/badge/site%20officiel-nova.akra13.fr-06b6d4" alt="Site officiel"></a>
@@ -32,6 +32,7 @@ Nova offre une flexibilité totale : accessible depuis un **navigateur web**, un
 ## 🚀 Fonctionnalités
 
 - **100 % Gratuit :** profitez de l'intégralité des fonctionnalités sans aucun abonnement ni frais caché.
+- **Avec ou sans compte :** commencez tout de suite, sans inscription — vos données restent sur votre appareil. Créez un compte gratuit quand vous le souhaitez pour les sauvegarder et les synchroniser : tout est transféré automatiquement.
 - **Écosystème synchronisé :** disponible sur le Web, **Windows**, **macOS**, **iOS**, **iPadOS**, **watchOS**, **CarPlay** et **visionOS** pour une transition parfaite entre vos appareils.
 - **Prise de notes avancée :** éditeur de texte riche, création de listes à cocher et organisation modulaire.
 - **Collaboration en temps réel :** invitez vos amis et partagez vos espaces de travail pour avancer ensemble.
