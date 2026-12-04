@@ -7,8 +7,9 @@
 <p align="center"><b>L'espace de travail tout-en-un, entièrement gratuit — sur le Web, Windows et tout l'écosystème Apple.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.0-orange" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.1.1-orange" alt="Version">
   <img src="https://img.shields.io/badge/plateformes-Web%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20watchOS%20%7C%20CarPlay%20%7C%20visionOS-blue" alt="Plateformes">
+  <img src="https://img.shields.io/badge/agents%20IA-MCP-8b5cf6" alt="Agents IA (MCP)">
   <img src="https://img.shields.io/badge/licence-propri%C3%A9taire-red" alt="Licence">
   <a href="https://nova.akra13.fr/"><img src="https://img.shields.io/badge/site%20officiel-nova.akra13.fr-06b6d4" alt="Site officiel"></a>
   <a href="https://apps.apple.com/app/nova-notes-t%C3%A2ches/id6822935655"><img src="https://img.shields.io/badge/App%20Store-disponible-0D96F6?logo=apple&logoColor=white" alt="Disponible sur l'App Store"></a>
@@ -29,9 +30,20 @@ Pensé pour la productivité et la collaboration, cet outil **multi-plateforme**
 
 Nova offre une flexibilité totale : accessible depuis un **navigateur web**, un **logiciel Windows dédié**, ou en **application native Apple** sur **macOS**, **iOS**, **iPadOS**, **watchOS**, **CarPlay** et **visionOS**, le tout parfaitement synchronisé en temps réel : vos notes, listes et espaces de travail restent identiques d'un appareil à l'autre.
 
+## 🤖 Nouveau : Nova pilotable par vos agents IA
+
+Le logiciel Windows embarque un **serveur MCP** (Model Context Protocol) : **Claude Code**, **Codex**, **Claude Desktop** et tout agent compatible MCP peuvent utiliser Nova directement, sur votre ordinateur.
+
+- « Planifie ma journée », « organise mon projet de déménagement », « range ma boîte de réception » : l'agent crée, classe et termine vos éléments, et **tout apparaît aussitôt dans Nova**.
+- **65 actions** : espaces, notes, tâches, listes à cocher, statuts, échéances, rappels, étiquettes, commentaires, modèles, corbeille, import et export.
+- **Vous gardez la main** : accès désactivé par défaut, autorisation demandée à l'écran, lecture seule possible, réglable dans **Réglages › Agents IA**.
+- **Installation en un clic** dans Claude Code, Codex et Claude Desktop, depuis les réglages.
+- Fonctionne **avec ou sans compte**.
+
 ## 🚀 Fonctionnalités
 
 - **100 % Gratuit :** profitez de l'intégralité des fonctionnalités sans aucun abonnement ni frais caché.
+- **Agents IA (MCP) :** laissez Claude Code, Codex ou Claude Desktop organiser vos notes et tâches à votre place (logiciel Windows).
 - **Avec ou sans compte :** commencez tout de suite, sans inscription — vos données restent sur votre appareil. Créez un compte gratuit quand vous le souhaitez pour les sauvegarder et les synchroniser : tout est transféré automatiquement.
 - **Écosystème synchronisé :** disponible sur le Web, **Windows**, **macOS**, **iOS**, **iPadOS**, **watchOS**, **CarPlay** et **visionOS** pour une transition parfaite entre vos appareils.
 - **Prise de notes avancée :** éditeur de texte riche, création de listes à cocher et organisation modulaire.
@@ -61,7 +73,7 @@ dans votre navigateur, sur ordinateur comme sur mobile.
 
 👉 **[Télécharger Nova pour Windows](https://dl.akra13.fr/nova)**
 
-Logiciel dédié, aucun droit administrateur requis pour l'installation ou l'exécution.
+Logiciel dédié, aucun droit administrateur requis pour l'installation ou l'exécution. Inclut le serveur MCP pour les agents IA.
 
 </td>
 <td width="33%" valign="top">
