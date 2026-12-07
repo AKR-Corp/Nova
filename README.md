@@ -97,8 +97,8 @@ Une seule app pour tout l'écosystème Apple :
 
 Retrouvez toutes les informations, captures d'écran et le détail des fonctionnalités sur les pages officielles du produit :
 
-- 🖥️ Windows — **[corp.akra13.fr/softs/Nova](https://corp.akra13.fr/softs/Nova/fr/)**
-- 🌐 Web — **[corp.akra13.fr/softs/NovaWeb](https://corp.akra13.fr/softs/NovaWeb/fr/)**
+- 🖥️ Windows — **[corp.akra13.fr/produits/nova/](https://corp.akra13.fr/produits/nova/)**
+- 🌐 Web — **[corp.akra13.fr/produits/nova/](https://corp.akra13.fr/produits/nova/)**
 
 ## ℹ️ À propos d'AKR Corp
 
