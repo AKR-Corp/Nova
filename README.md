@@ -7,7 +7,7 @@
 <p align="center"><b>L'espace de travail tout-en-un, entièrement gratuit — sur le Web, Windows et tout l'écosystème Apple.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.2-orange" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.1.3-orange" alt="Version">
   <img src="https://img.shields.io/badge/plateformes-Web%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20watchOS%20%7C%20CarPlay%20%7C%20visionOS-blue" alt="Plateformes">
   <img src="https://img.shields.io/badge/langues-14-22c55e" alt="14 langues">
   <img src="https://img.shields.io/badge/agents%20IA-MCP-8b5cf6" alt="Agents IA (MCP)">
