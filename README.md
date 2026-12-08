@@ -7,8 +7,9 @@
 <p align="center"><b>L'espace de travail tout-en-un, entièrement gratuit — sur le Web, Windows et tout l'écosystème Apple.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.1-orange" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.1.2-orange" alt="Version">
   <img src="https://img.shields.io/badge/plateformes-Web%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20watchOS%20%7C%20CarPlay%20%7C%20visionOS-blue" alt="Plateformes">
+  <img src="https://img.shields.io/badge/langues-14-22c55e" alt="14 langues">
   <img src="https://img.shields.io/badge/agents%20IA-MCP-8b5cf6" alt="Agents IA (MCP)">
   <img src="https://img.shields.io/badge/licence-propri%C3%A9taire-red" alt="Licence">
   <a href="https://nova.akra13.fr/"><img src="https://img.shields.io/badge/site%20officiel-nova.akra13.fr-06b6d4" alt="Site officiel"></a>
@@ -30,7 +31,15 @@ Pensé pour la productivité et la collaboration, cet outil **multi-plateforme**
 
 Nova offre une flexibilité totale : accessible depuis un **navigateur web**, un **logiciel Windows dédié**, ou en **application native Apple** sur **macOS**, **iOS**, **iPadOS**, **watchOS**, **CarPlay** et **visionOS**, le tout parfaitement synchronisé en temps réel : vos notes, listes et espaces de travail restent identiques d'un appareil à l'autre.
 
-## 🤖 Nouveau : Nova pilotable par vos agents IA
+## 🌍 Nouveau : Nova en 14 langues
+
+Nova parle maintenant **français, anglais, espagnol, allemand, italien, portugais, néerlandais, russe, japonais, chinois, polonais, turc, coréen et arabe**.
+
+- La langue suit **automatiquement** celle de votre appareil.
+- Vous la changez à tout moment dans les **réglages**, avec un sélecteur illustré par les drapeaux des pays.
+- Sur Windows, le logiciel, son menu, ses réglages et son **nouvel installateur** sont traduits eux aussi.
+
+## 🤖 Nova pilotable par vos agents IA
 
 Le logiciel Windows embarque un **serveur MCP** (Model Context Protocol) : **Claude Code**, **Codex**, **Claude Desktop** et tout agent compatible MCP peuvent utiliser Nova directement, sur votre ordinateur.
 
@@ -43,6 +52,7 @@ Le logiciel Windows embarque un **serveur MCP** (Model Context Protocol) : **Cla
 ## 🚀 Fonctionnalités
 
 - **100 % Gratuit :** profitez de l'intégralité des fonctionnalités sans aucun abonnement ni frais caché.
+- **14 langues :** l'interface prend automatiquement la langue de votre appareil, modifiable dans les réglages.
 - **Agents IA (MCP) :** laissez Claude Code, Codex ou Claude Desktop organiser vos notes et tâches à votre place (logiciel Windows).
 - **Avec ou sans compte :** commencez tout de suite, sans inscription — vos données restent sur votre appareil. Créez un compte gratuit quand vous le souhaitez pour les sauvegarder et les synchroniser : tout est transféré automatiquement.
 - **Écosystème synchronisé :** disponible sur le Web, **Windows**, **macOS**, **iOS**, **iPadOS**, **watchOS**, **CarPlay** et **visionOS** pour une transition parfaite entre vos appareils.
@@ -73,7 +83,7 @@ dans votre navigateur, sur ordinateur comme sur mobile.
 
 👉 **[Télécharger Nova pour Windows](https://dl.akra13.fr/nova)**
 
-Logiciel dédié, aucun droit administrateur requis pour l'installation ou l'exécution. Inclut le serveur MCP pour les agents IA.
+Logiciel dédié, installé pour tous les utilisateurs de l'ordinateur, avec un installateur moderne dans votre langue. Inclut le serveur MCP pour les agents IA.
 
 </td>
 <td width="33%" valign="top">
